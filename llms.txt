@@ -1,0 +1,61 @@
+# CIV102 Formula Sheet
+
+> A free 41-page PDF formula sheet for CIV102, Structures and Materials, a first-year Engineering Science course at the University of Toronto. Compiled by student Jingci Ma in Fall 2026. Unofficial.
+
+- Course: CIV102, Structures and Materials
+- University: University of Toronto (UofT)
+- Program: Engineering Science (EngSci), first year
+- Author: Jingci Ma, also known as Mark Ma, Engineering Science student
+- Term: Fall 2026
+- Format: PDF, 41 pages, US Letter, English, with diagrams
+- Default units: N, mm, MPa
+- Cost: free, no sign-up
+
+## Links
+
+- [PDF, direct file](https://raw.githubusercontent.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/main/CIV102_Formula_Sheet_Fall_2026.pdf): the complete formula sheet
+- [Repository](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet): README with page previews, contents and issue tracker
+- [Resource page](https://jingci-ma.github.io/resources/): the same resource on the author's website
+- [Author's website](https://jingci-ma.github.io): engineering projects and research
+
+## Topics covered
+
+- 1. Statics and loads (p. 3): Units, signs, equilibrium and support reactions (p. 3); Distributed loads, resultants and self-weight (p. 4)
+- 2. Cables (p. 5): General cable equations (p. 5); Parabolic cable, sag, tension and wire count (p. 6); Central point load and self-weight catenary (p. 7)
+- 3. Axial members, materials and energy (p. 8): Stress, strain and deformation (p. 8); Temperature and self-weight (p. 9); Yielding and elastic unloading (p. 10); Strain energy, Castigliano’s theorem and impact (p. 11)
+- 4. Trusses, buckling and virtual work (p. 12): Joint equilibrium, zero-force members and stability (p. 12); Member sizing and Euler buckling (p. 13); Cross bracing under wind and chord compression (p. 14); Virtual work for trusses and beams (p. 15)
+- 5. Wind and vibration (p. 16): Wind pressure and drag (p. 16); Natural frequency (p. 17); Damping, harmonic loading and dynamic amplification (p. 18)
+- 6. Beams: shear force and bending moment (p. 19): Sign conventions and load, shear and moment diagrams (p. 19); Point loads, couples, supports and hinges (p. 20); Common beam reactions and maximum moments (p. 20)
+- 7. Section properties for bending (p. 21): Centroid and neutral axis (p. 21); Second moment of area and parallel-axis theorem (p. 21); Symmetric I-section (p. 22)
+- 8. Flexural stresses and basic beam design (p. 23): Navier equation, curvature and extreme fibres (p. 23); Failure checks, safety factor and section selection (p. 24); Self-weight and unit conversion (p. 24)
+- 9. Beam deflections: moment-area theorems (p. 25): Curvature and tangential deviation (p. 25); Diagram areas and common deflections (p. 25); Moment-area diagrams and centroid locations (p. 26); Fixed, symmetric and two-support cases (p. 27)
+- 10. Shear stresses in beams and connections (p. 28): Jourawski equation, shear flow and connections (p. 28); Shear strength and timber checks (p. 28); Variable-width sections and timber design (p. 29)
+- 11. Matboard and thin-walled box girders (p. 30): Combined axial force and bending (p. 30); Material strength and glue shear (p. 30); Four plate buckling modes (p. 31); Box girder dimensions and shear cuts (p. 32); Failure load and factor of safety (p. 33); Eight failure modes to check (p. 33)
+- 12. Concrete: material properties and flexure (p. 34): Concrete, reinforcing steel and self-weight (p. 34); Cracked section and neutral axis (p. 34); T-beams under positive and negative moments (p. 35); Steel and concrete stresses after cracking (p. 36); Safe flexural moment and steel yielding (p. 36); Flexural design flow (p. 36)
+- 13. Reinforced concrete: shear strength (p. 37): Shear demand, concrete crushing and stirrup contribution (p. 37); Stirrup legs, truss model and design shear (p. 38); Design capacity and stirrup spacing (p. 39)
+- 14. Plain and prestressed concrete (p. 40): Plain concrete and masonry under combined loading (p. 40); Prestress by the force-in-tendon method (p. 41)
+
+## Intended audience
+
+- Students taking CIV102 at the University of Toronto who want a reference while studying or reviewing for the final exam
+- First-year engineering students elsewhere who are learning statics, beam theory, thin-walled girders or reinforced concrete
+
+## Limitations and academic integrity
+
+- Unofficial study guide. Not produced, reviewed or endorsed by the University of Toronto or the course teaching team.
+- Formatting was assisted by ChatGPT. The notes may contain errors; corrections are accepted through the issue tracker.
+- It reflects conventions and factors used in Fall 2026. Where it differs from an instructor's material, the instructor's material takes precedence.
+- Course rules may require students to prepare their own exam materials. The notes are for reference and should not be printed directly for the exam.
+- The repository contains no course slides, examinations or instructor documents.
+
+## Related search terms
+
+- University of Toronto CIV102 formula sheet
+- CIV102 final exam review
+- CIV102 Engineering Science notes
+- UofT EngSci first year structures and materials
+- CIV102 matboard bridge formulas
+- CIV102 reinforced concrete design
+- CIV102 moment area method
+- CIV102 truss virtual work
+- CIV102 cheat sheet
