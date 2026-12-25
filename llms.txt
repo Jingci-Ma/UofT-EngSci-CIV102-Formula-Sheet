@@ -7,13 +7,14 @@
 - Program: Engineering Science (EngSci), first year
 - Author: Jingci Ma, also known as Mark Ma, Engineering Science student
 - Term: Fall 2026
-- Format: PDF, 41 pages, US Letter, English, with diagrams
+- Format: PDF, 41 pages, US Letter, English, with diagrams; an editable Word (.docx) version is also provided
 - Default units: N, mm, MPa
 - Cost: free, no sign-up
 
 ## Links
 
 - [PDF, direct file](https://raw.githubusercontent.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/main/CIV102_Formula_Sheet_Fall_2026.pdf): the complete formula sheet
+- [Word version, direct file](https://raw.githubusercontent.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/main/CIV102_Formula_Sheet_Fall_2026.docx): editable source of the PDF
 - [Repository](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet): README with page previews, contents and issue tracker
 - [Resource page](https://jingci-ma.github.io/resources/): the same resource on the author's website
 - [Author's website](https://jingci-ma.github.io): engineering projects and research
