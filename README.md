@@ -8,7 +8,7 @@ Compiled by [Jingci Ma](https://jingci-ma.github.io)
 
 41 pages · PDF · 1.8 MB
 
-Want your own version? [Download the Word file](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/raw/main/CIV102_Formula_Sheet_Fall_2026.docx) (.docx, 1.5 MB) and edit your copy however you like.
+Want your own version? [Download the Word file](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/raw/main/CIV102_Formula_Sheet_Fall_2026.docx) (.docx, 1.5 MB) to create your own study notes. Please check your instructor’s exam material policy before use.
 
 | | |
 |---|---|
@@ -91,3 +91,15 @@ I originally compiled this formula sheet while preparing for my CIV102 final exa
 If you found this resource helpful, consider giving this repository a ⭐. It helps other students discover it as well.
 
 You're also welcome to explore my [personal website](https://jingci-ma.github.io) and check out my other [engineering projects](https://jingci-ma.github.io/projects/), [research](https://jingci-ma.github.io/research/) and [academic resources](https://jingci-ma.github.io/resources/).
+
+## License
+
+This work is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0).
+
+You are welcome to share and adapt these materials for
+non-commercial purposes, provided that appropriate credit
+is given and adaptations are distributed under the same license.
+
+© 2026 Jingci Ma
