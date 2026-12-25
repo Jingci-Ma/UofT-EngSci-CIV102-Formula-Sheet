@@ -6,7 +6,7 @@ Compiled by [Jingci Ma](https://jingci-ma.github.io)
 
 ### [Download the PDF](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/raw/main/CIV102_Formula_Sheet_Fall_2026.pdf) &nbsp;·&nbsp; [View it on GitHub](CIV102_Formula_Sheet_Fall_2026.pdf)
 
-41 pages · PDF · 1.8 MB · Free
+41 pages · PDF · 1.8 MB
 
 Want your own version? [Download the Word file](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/raw/main/CIV102_Formula_Sheet_Fall_2026.docx) (.docx, 1.5 MB) and edit your copy however you like.
 
