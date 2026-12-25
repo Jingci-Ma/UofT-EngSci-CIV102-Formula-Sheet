@@ -10,6 +10,7 @@
 - Format: PDF, 41 pages, US Letter, English, with diagrams; an editable Word (.docx) version is also provided
 - Default units: N, mm, MPa
 - Cost: free, no sign-up
+- License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), © 2026 Jingci Ma
 
 ## Links
 
