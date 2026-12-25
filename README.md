@@ -8,7 +8,7 @@ Compiled by [Jingci Ma](https://jingci-ma.github.io)
 
 41 pages · PDF · 1.8 MB · Free
 
-Want to adapt it? [Download the editable Word version](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/raw/main/CIV102_Formula_Sheet_Fall_2026.docx) (.docx, 1.5 MB).
+Want your own version? [Download the Word file](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/raw/main/CIV102_Formula_Sheet_Fall_2026.docx) (.docx, 1.5 MB) and edit your copy however you like.
 
 | | |
 |---|---|
@@ -80,7 +80,7 @@ Page numbers match the numbers printed in the PDF. Subsection pages are in brack
 
 Found a mistake or have a suggestion?
 
-Feel free to [open an issue](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/issues) or submit a pull request. The [Word file](CIV102_Formula_Sheet_Fall_2026.docx) is the editable source of the PDF, so please make text and formula changes there. Contributions that improve the accuracy and clarity of these notes are always welcome.
+Feel free to [open an issue](https://github.com/Jingci-Ma/UofT-EngSci-CIV102-Formula-Sheet/issues) and I will look into it. If you want to change the notes for your own use, download the Word file and edit your own copy.
 
 ## About the author
 
